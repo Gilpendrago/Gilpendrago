@@ -34,15 +34,23 @@ I like building things, experimenting with technologies, and figuring out how st
 
 **Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,js,python,php,rust](https://skillicons.dev/icons?i=c,cpp,js,python,php,rust)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,js,python,php,rust](https://skillicons.dev/icons?i=c,cpp,js,python,php,rust)" />
+\</p>
 
 **Web Technologies & UI**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />   \<img src="[https://img.shields.io/badge/Slint-2379C5?style=flat&labelColor=30343B](https://img.shields.io/badge/Slint-2379C5?style=flat\&labelColor=30343B)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
+&#x20; \<img src="[https://img.shields.io/badge/Slint-2379C5?style=flat&labelColor=30343B](https://img.shields.io/badge/Slint-2379C5?style=flat\&labelColor=30343B)" />
+\</p>
 
 **Tools & Environment**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,cursor](https://skillicons.dev/icons?i=git,github,vscode,cursor)" />   \<img src="[https://img.shields.io/badge/Google_Antigravity-6B7280?style=flat&labelColor=30343B](https://img.shields.io/badge/Google_Antigravity-6B7280?style=flat\&labelColor=30343B)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,cursor](https://skillicons.dev/icons?i=git,github,vscode,cursor)" />
+&#x20; \<img src="[https://img.shields.io/badge/Google_Antigravity-6B7280?style=flat&labelColor=30343B](https://img.shields.io/badge/Google_Antigravity-6B7280?style=flat\&labelColor=30343B)" />
+\</p>
 
 ---
 
